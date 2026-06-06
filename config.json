@@ -1,6 +1,6 @@
 {
-  "version": "1.4.3",
-  "lastUpdated": "2026-05-05",
+  "version": "1.4.4",
+  "lastUpdated": "2026-06-06",
   "author": "Aurelius Secundus",
   "handle": "@AigleRoyal28",
   "global": {
@@ -238,6 +238,53 @@
         "texte": "Appliquer une des 6 Lois Fondamentales à une décision concrète de la journée.",
         "categorie": "Doctrine",
         "icone": "◈"
+      }
+    },
+    "kharisma": {
+      "title": "KHARISMA",
+      "tagline": "L'art du charisme — forgé par le stoïcisme",
+      "url": "https://macdubh28.github.io/KHARISMA/",
+      "repo": "https://github.com/Macdubh28/KHARISMA",
+      "status": "active",
+      "maintenanceMode": false,
+      "maintenanceMessage": "",
+      "nav": [
+        {
+          "label": "Les Piliers",
+          "href": "index.html"
+        },
+        {
+          "label": "Présence",
+          "href": "pages/presence.html"
+        },
+        {
+          "label": "Puissance",
+          "href": "pages/puissance.html"
+        },
+        {
+          "label": "Chaleur",
+          "href": "pages/chaleur.html"
+        },
+        {
+          "label": "Éthique",
+          "href": "pages/ethique.html"
+        },
+        {
+          "label": "Pratique",
+          "href": "pages/pratique.html"
+        }
+      ],
+      "color": "#d4a843",
+      "icon": "Χ",
+      "citation": {
+        "text": "Le charisme véritable n'est que le rayonnement d'une âme ordonnée.",
+        "author": "KHARISMA",
+        "source": "La Passerelle"
+      },
+      "objectifDuJour": {
+        "texte": "Pratiquer un des trois piliers — présence, puissance ou chaleur — dans une interaction réelle.",
+        "categorie": "Charisme",
+        "icone": "✦"
       }
     },
     "dashboard": {
