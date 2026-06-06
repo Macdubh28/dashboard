@@ -1,5 +1,5 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "lastUpdated": "2026-06-06",
   "author": "Aurelius Secundus",
   "handle": "@AigleRoyal28",
@@ -285,6 +285,73 @@
         "texte": "Pratiquer un des trois piliers — présence, puissance ou chaleur — dans une interaction réelle.",
         "categorie": "Charisme",
         "icone": "✦"
+      }
+    },
+    "obsidian": {
+      "title": "OBSIDIAN",
+      "tagline": "Les 5 Accords Toltèques — convergence avec le stoïcisme",
+      "url": "https://macdubh28.github.io/obsidian/",
+      "repo": "https://github.com/Macdubh28/obsidian",
+      "status": "active",
+      "maintenanceMode": false,
+      "maintenanceMessage": "",
+      "nav": [
+        {
+          "label": "Accueil",
+          "href": "index.html"
+        },
+        {
+          "label": "Accord I",
+          "href": "accord-1.html"
+        },
+        {
+          "label": "Accord II",
+          "href": "accord-2.html"
+        },
+        {
+          "label": "Accord III",
+          "href": "accord-3.html"
+        },
+        {
+          "label": "Accord IV",
+          "href": "accord-4.html"
+        },
+        {
+          "label": "Accord V",
+          "href": "accord-5.html"
+        },
+        {
+          "label": "Citations",
+          "href": "citations.html"
+        },
+        {
+          "label": "Journal",
+          "href": "journal.html"
+        },
+        {
+          "label": "Méditation",
+          "href": "meditation.html"
+        },
+        {
+          "label": "Progression",
+          "href": "progression.html"
+        },
+        {
+          "label": "Convergence",
+          "href": "convergence.html"
+        }
+      ],
+      "color": "#d4a843",
+      "icon": "🌑",
+      "citation": {
+        "text": "Maîtrise ta parole, doute de tes certitudes : la liberté commence là.",
+        "author": "OBSIDIAN",
+        "source": "Convergence Toltèque-Stoïcienne"
+      },
+      "objectifDuJour": {
+        "texte": "Appliquer un des 5 accords toltèques à une situation réelle, puis le relier à un principe stoïcien.",
+        "categorie": "Convergence",
+        "icone": "🌑"
       }
     },
     "dashboard": {
