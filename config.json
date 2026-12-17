@@ -1,6 +1,6 @@
 {
-  "version": "1.4.5",
-  "lastUpdated": "2026-06-06",
+  "version": "1.4.6",
+  "lastUpdated": "2026-12-15",
   "author": "Aurelius Secundus",
   "handle": "@AigleRoyal28",
   "global": {
@@ -21,7 +21,7 @@
       "title": "HEGEMONIKON",
       "tagline": "La Citadelle Intérieure — Discipline Stoïcienne",
       "url": "https://macdubh28.github.io/HEGEMONIKON/",
-      "repo": "https://github.com/Macdubh28/hegemonikon",
+      "repo": "https://github.com/Macdubh28/HEGEMONIKON",
       "status": "active",
       "maintenanceMode": false,
       "maintenanceMessage": "",
@@ -50,8 +50,8 @@
       "color": "#C9A84C",
       "icon": "🏛️",
       "citation": {
-        "text": "Ce n'est pas ce qui t'arrive qui te fait souffrir, mais l'idee que tu t'en fais.",
-        "author": "Epictete",
+        "text": "Ce n'est pas ce qui t'arrive qui te fait souffrir, mais l'idée que tu t'en fais.",
+        "author": "Épictète",
         "source": "Manuel"
       },
       "objectifDuJour": {
@@ -87,22 +87,22 @@
         },
         {
           "label": "Exercices",
-          "href": "exercices.html"
+          "href": "exercices-stoiciens.html"
         },
         {
           "label": "Morale de Ghost",
-          "href": "morale-ghost.html"
+          "href": "https://macdubh28.github.io/morale-de-ghost/"
         }
       ],
       "color": "#8B6914",
       "icon": "📜",
       "citation": {
-        "text": "Agis comme si chaque moment de ta vie etait le dernier.",
-        "author": "Marc Aurele",
-        "source": "Pensees, II.5"
+        "text": "Agis comme si chaque moment de ta vie était le dernier.",
+        "author": "Marc Aurèle",
+        "source": "Pensées, II.5"
       },
       "objectifDuJour": {
-        "texte": "Etudier une citation stoicienne et l'appliquer a une situation concrete de la journee.",
+        "texte": "Étudier une citation stoïcienne et l'appliquer à une situation concrète de la journée.",
         "categorie": "Philosophie",
         "icone": "📖"
       }
@@ -111,7 +111,7 @@
       "title": "ASH & STEEL",
       "tagline": "Curation hip-hop — Discipline, minimalisme, réalisme new-yorkais",
       "url": "https://macdubh28.github.io/ash-and-steel/",
-      "repo": "https://github.com/Macdubh28/ASH-STEEL",
+      "repo": "https://github.com/Macdubh28/ash-and-steel",
       "status": "active",
       "maintenanceMode": false,
       "maintenanceMessage": "",
@@ -373,7 +373,7 @@
     }
   },
   "citation": {
-    "text": "Tu as du pouvoir sur ton esprit, pas sur les evenements. Realise cela, et tu trouveras la force.",
-    "author": "Marc Aurele, Pensees"
+    "text": "Tu as du pouvoir sur ton esprit, pas sur les événements. Réalise cela, et tu trouveras la force.",
+    "author": "Marc Aurèle, Pensées"
   }
 }
