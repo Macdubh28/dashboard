@@ -17,7 +17,7 @@
   }
 
   function applyQuote(cfg) {
-    const q = cfg?.global?.quoteOfDay;
+    const q = cfg?.global?.citationDuJour || cfg?.global?.quoteOfDay;
     if (!q) return;
     document.querySelectorAll('[data-config="quote-text"]').forEach(el => { el.textContent = q.text; });
     document.querySelectorAll('[data-config="quote-author"]').forEach(el => {
