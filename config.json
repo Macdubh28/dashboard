@@ -1,6 +1,6 @@
 {
-  "version": "1.4.6",
-  "lastUpdated": "2026-12-15",
+  "version": "1.4.7",
+  "lastUpdated": "2026-12-21",
   "author": "Aurelius Secundus",
   "handle": "@AigleRoyal28",
   "global": {
@@ -11,9 +11,9 @@
       "Stoïcisme"
     ],
     "citationDuJour": {
-      "text": "Tu as du pouvoir sur ton esprit, pas sur les événements extérieurs. Prends-en conscience et tu trouveras la force.",
+      "text": "Si quelque objet extérieur te chagrine, ce n'est pas lui, c'est le jugement que tu portes sur lui qui te trouble. Il ne tient qu'à toi d'effacer ce jugement de ton âme.",
       "author": "Marc Aurèle",
-      "source": "Pensées"
+      "source": "Pensées, VIII.47 (trad. Pierron, 1843)"
     }
   },
   "platforms": {
@@ -50,9 +50,9 @@
       "color": "#C9A84C",
       "icon": "🏛️",
       "citation": {
-        "text": "Ce n'est pas ce qui t'arrive qui te fait souffrir, mais l'idée que tu t'en fais.",
+        "text": "Ce qui trouble les hommes, ce ne sont pas les choses, mais leurs opinions sur les choses.",
         "author": "Épictète",
-        "source": "Manuel"
+        "source": "Manuel, V (trad. Guyau, 1875)"
       },
       "objectifDuJour": {
         "texte": "Pratiquer la memento mori : contempler la finitude pour agir avec urgence.",
@@ -97,9 +97,9 @@
       "color": "#8B6914",
       "icon": "📜",
       "citation": {
-        "text": "Agis comme si chaque moment de ta vie était le dernier.",
+        "text": "Débarrasse ton âme de toute autre pensée : tu l'en débarrasseras si tu considères chacun de tes actes comme le dernier de ta vie […]",
         "author": "Marc Aurèle",
-        "source": "Pensées, II.5"
+        "source": "Pensées, II.5 (trad. Pierron, 1843)"
       },
       "objectifDuJour": {
         "texte": "Étudier une citation stoïcienne et l'appliquer à une situation concrète de la journée.",
@@ -187,9 +187,9 @@
       "color": "#5b8fd4",
       "icon": "🦅",
       "citation": {
-        "text": "Le sage ne se trouble pas : il observe, il pèse, il agit.",
-        "author": "Sénèque",
-        "source": "De Ira"
+        "text": "Il faut effacer les impressions de nos sens ; arrêter notre emportement ; éteindre notre désir ; être le maître de notre âme.",
+        "author": "Marc Aurèle",
+        "source": "Pensées, IX.7 (trad. Pierron, 1843)"
       },
       "objectifDuJour": {
         "texte": "Pratiquer la réaction différée : face à un déclencheur, attendre 10 secondes avant toute parole.",
@@ -373,7 +373,7 @@
     }
   },
   "citation": {
-    "text": "Tu as du pouvoir sur ton esprit, pas sur les événements. Réalise cela, et tu trouveras la force.",
-    "author": "Marc Aurèle, Pensées"
+    "text": "Si quelque objet extérieur te chagrine, ce n'est pas lui, c'est le jugement que tu portes sur lui qui te trouble. Il ne tient qu'à toi d'effacer ce jugement de ton âme.",
+    "author": "Marc Aurèle, Pensées, VIII.47 (trad. Pierron, 1843)"
   }
 }
