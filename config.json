@@ -1,6 +1,6 @@
 {
-  "version": "1.4.7",
-  "lastUpdated": "2026-12-21",
+  "version": "1.4.8",
+  "lastUpdated": "2026-12-23",
   "author": "Aurelius Secundus",
   "handle": "@AigleRoyal28",
   "global": {
@@ -106,6 +106,43 @@
         "categorie": "Philosophie",
         "icone": "📖"
       }
+    },
+    "bibliotheque": {
+      "title": "BIBLIOTHÈQUE GHOST",
+      "tagline": "Les textes stoïciens, à lire même hors connexion",
+      "url": "https://macdubh28.github.io/bibliotheque-publique/",
+      "repo": "https://github.com/Macdubh28/bibliotheque-publique",
+      "status": "active",
+      "maintenanceMode": false,
+      "maintenanceMessage": "",
+      "nav": [
+        {
+          "label": "Accueil",
+          "href": "index.html"
+        },
+        {
+          "label": "Marc Aurèle",
+          "href": "marc-aurele-pensees-pierron-1843.html"
+        },
+        {
+          "label": "Épictète — Entretiens",
+          "href": "epictete-entretiens-courdaveaux-1862.html"
+        },
+        {
+          "label": "Épictète — Manuel",
+          "href": "epictete-manuel-guyau-1875.html"
+        },
+        {
+          "label": "Sénèque",
+          "href": "seneque-lettres-baillard-1861.html"
+        },
+        {
+          "label": "Diogène Laërce",
+          "href": "diogene-laerce-vies-zevort-1847.html"
+        }
+      ],
+      "color": "#C9A84C",
+      "icon": "📖"
     },
     "ash-and-steel": {
       "title": "ASH & STEEL",
