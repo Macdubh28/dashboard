@@ -31,7 +31,7 @@
     .quote-banner cite { display:block; margin-top:0.6rem; font-family:'Montserrat',sans-serif; font-size:0.65rem; letter-spacing:0.2em; color:var(--bronze); text-transform:uppercase; font-style:normal; }
     .section-title { font-family:'Cinzel',serif; font-size:0.65rem; letter-spacing:0.35em; color:var(--bronze-dim); text-transform:uppercase; margin-bottom:1.2rem; display:flex; align-items:center; gap:0.75rem; }
     .section-title::after { content:''; flex:1; height:1px; background:linear-gradient(to right,var(--bronze-dim),transparent); }
-    .platforms-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:1.25rem; margin-bottom:3rem; }
+    .platforms-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr)); gap:1.25rem; margin-bottom:3rem; }
     .platform-card { background:var(--noir-2); border:1px solid rgba(201,168,76,0.15); padding:1.5rem; position:relative; overflow:hidden; transition:border-color 0.3s,transform 0.2s; }
     .platform-card:hover { border-color:rgba(201,168,76,0.45); transform:translateY(-2px); }
     .platform-card.maintenance { border-color:rgba(192,57,43,0.4); }
@@ -80,7 +80,7 @@
     .json-key { color:var(--bronze); } .json-str { color:#9ece6a; } .json-bool { color:#f7768e; } .json-num { color:#7aa2f7; }
     .git-commands { background:var(--noir-3); border:1px solid rgba(201,168,76,0.15); border-left:3px solid var(--bronze); padding:1.25rem; margin-top:1.5rem; }
     .git-commands h4 { font-family:'Cinzel',serif; font-size:0.65rem; letter-spacing:0.2em; color:var(--bronze); text-transform:uppercase; margin-bottom:0.75rem; }
-    .git-commands code { display:block; font-family:'Courier New',monospace; font-size:0.72rem; color:var(--creme-dim); line-height:1.9; }
+    .git-commands code { display:block; overflow-wrap:anywhere; font-family:'Courier New',monospace; font-size:0.72rem; color:var(--creme-dim); line-height:1.9; }
     .git-commands code span { color:var(--bronze); }
     footer { position:relative; z-index:1; text-align:center; padding:2rem; border-top:1px solid rgba(201,168,76,0.1); font-family:'Montserrat',sans-serif; font-size:0.6rem; letter-spacing:0.2em; color:rgba(201,168,76,0.3); text-transform:uppercase; }
     @keyframes fadeInUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
@@ -88,7 +88,7 @@
     .platforms-grid .platform-card:nth-child(2){animation:fadeInUp 0.4s 0.38s ease both}
     .platforms-grid .platform-card:nth-child(3){animation:fadeInUp 0.4s 0.46s ease both}
     .editor-section{animation:fadeInUp 0.4s 0.5s ease both}
-    @media(max-width:640px){header{flex-direction:column;gap:0.75rem;text-align:center}.form-row{grid-template-columns:1fr}main{padding:1.5rem 1rem 3rem}}
+    @media(max-width:640px){header{flex-direction:column;gap:0.75rem;text-align:center}.form-row{grid-template-columns:1fr}main{padding:1.5rem 1rem 3rem}.header-brand{flex-wrap:wrap;justify-content:center}.editor-tabs{flex-wrap:wrap}.editor-tab{flex:1 1 auto}}
   </style>
 </head>
 <body>
